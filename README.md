@@ -20,7 +20,7 @@ Alumna en práctica capacitada para construir aplicaciones multiplataforma, dise
 | **Lenguajes y Desarrollo** | Python, C#, JavaScript, HTML5, CSS3, Kotlin (Android Studio) |
 | **Bases de Datos** | MongoDB, Oracle SQL Developer, Oracle Data Modeler, SQL Server Management Studio (SSMS) |
 | **Redes** | Cisco Routing & Switching, Administración de Redes, Cisco Packet Tracer |
-| **Ciberseguridad** | Seguridad de Red, Análisis de Vulnerabilidades, Participación en Capture The Flag (CTF) |
+| **Ciberseguridad** | Seguridad de Red, Análisis de Vulnerabilidades, Participación en Capture The Flag (CTF) (Kali Linux - Nmap) |
 | **Infraestructura y Cloud** | Linux (Ubuntu, CentOS), Máquinas Virtuales, Docker, Oracle Cloud (OCI), Google Cloud Platform (GCP) |
 | **Entornos y Productividad** | Visual Studio Code, Git / GitHub, Microsoft Office |
 
