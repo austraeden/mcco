@@ -9,3 +9,8 @@ Alumna en práctica capacitada para construir aplicaciones multiplataforma, dise
 * **[Despliegue de Servicios con Docker](https://github.com)** — Contenedorización de aplicación web y base de datos mediante Docker Compose.
 * **[Diseño y Seguridad de Red Corporativa](https://github.com)** — Topología con VLANs, enrutamiento y listas de control de acceso en Packet Tracer.
 
+## Lenguajes/herramientas manejadas
+Programación JavaScript, C# y Python	Diseño Web con HTML5+CSS	Cisco Routing/Switching 	Administración y Seguridad de Red
+VSCode	Android Studio (Kotlin)	Oracle Cloud	Google Cloud
+Microsoft Office	Linux Ubuntu y CentOS	Greenfoot	MongoDB 
+SQL Developer, Data Modeler y Server Management Studio	Packet Tracer	Máquinas virtuales	Clas (académico)
