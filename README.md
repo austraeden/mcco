@@ -10,7 +10,7 @@ Alumna en práctica capacitada para construir aplicaciones multiplataforma, dise
 
 * **[Integración de Plataformas y Datos](https://github.com/austraeden/IntegracionDePlataformas)** — Conexión entre aplicación multiplataforma y base de datos en entorno productivo.
 * **[Despliegue de Servicios con Docker](https://github.com/austraeden/devops-web-docker-kubernetes)** — Contenedorización de aplicación web y base de datos mediante Docker Compose.
-* **[Diseño y Seguridad de Red Corporativa](https://github.com)** — Topología con VLANs, enrutamiento y listas de control de acceso en Packet Tracer.
+* **[Diseño y Seguridad de Red Corporativa](https://github.com/austraeden/cisco-ospf-eigrp-redistribution)** — Topología con VLANs, enrutamiento y listas de control de acceso en Packet Tracer.
 
 
 ## 🛠️ Stack Tecnológico y Herramientas
